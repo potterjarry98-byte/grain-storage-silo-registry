@@ -1,0 +1,1 @@
+# grain-storage-silo-registry
